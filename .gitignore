@@ -54,9 +54,8 @@ backend/backend-live.out.log
 backend/backend-live.err.log
 
 #github
-.git*
-
 .bashrc
+.bash_profile
 .profile
 .zprofile
 .zshrc
@@ -64,3 +63,18 @@ backend/backend-live.err.log
 .mcp.json
 .idea
 .vscode
+
+# JSON files
+*.json
+
+# Keep essential project JSON files (recommended)
+!package.json
+!tsconfig.json
+
+# Metadata files
+*.meta
+*.metadata
+*.metadata.json
+.DS_Store
+Thumbs.db
+desktop.ini
