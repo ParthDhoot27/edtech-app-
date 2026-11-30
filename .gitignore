@@ -55,3 +55,12 @@ backend/backend-live.err.log
 
 #github
 .git*
+
+.bashrc
+.profile
+.zprofile
+.zshrc
+.ripgreprc
+.mcp.json
+.idea
+.vscode
