@@ -78,3 +78,6 @@ backend/backend-live.err.log
 .DS_Store
 Thumbs.db
 desktop.ini
+.bash_profile
+.gitconfig 
+_metadata.json
