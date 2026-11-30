@@ -194,12 +194,6 @@ frontend/
   package.json
   vite.config.js
   tailwind.config.js
-
-sample/
-  sample_corpus.txt
-
-docs/
-  video-explanation.mp4
 ```
 
 ## License
