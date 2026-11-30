@@ -52,3 +52,6 @@ test-bg2.log
 tmp-start.txt
 backend/backend-live.out.log
 backend/backend-live.err.log
+
+#github
+.git*

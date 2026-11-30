@@ -43,7 +43,7 @@ function LandingPage() {
               <span className="block text-slate-200">Turn lectures into clarity.</span>
             </h1>
             <p className="max-w-xl text-sm leading-7 text-slate-200/90 sm:text-base">
-              A cinematic AI learning studio that transforms long lectures into accurate three-paragraph synthesis,
+              A cinematic AI learning studio that transforms long lectures into accurate paragraph synthesis,
               focused revision bullets, grounded chat answers, and exam-ready MCQs.
             </p>
 
